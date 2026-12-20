@@ -1,3 +1,0 @@
-# How Amplify works
-The companion guides an assistant to identify the goal and unresolved bottleneck, select one suitable method (another only for a distinct gap), compare existing solutions before new work, verify load-bearing claims with relevant evidence, correct material flaws within a bounded loop, and finish the original assignment. It contains task routes for architecture, debugging, quantitative work, research, design, review and learning.
-It does not execute code, access your files automatically, modify a model's weights, guarantee correctness or prove cost reduction. Compare it against a matched strong follow-up without an attachment to isolate the value of the actual file. For simple tasks, no additional procedure may be useful.

@@ -1,4 +1,0 @@
-# Workflow Intelligence community skill v0.3.0-public.1
-[Download community skill ZIP](DAI_Workflow_Intelligence_Community_v0.3.0-public.1.zip) or browse [source](source/).
-A native-skill-style adaptation of the private WIL v0.3.0 update, designed for assistants that support skill instructions and resources. The public edition includes a compact skill, goal-to-workflow method and the existing BOOST Starter package. Its manifest is illustrative and host compatibility/import is NOT TESTED. No plugin-store listing or installation is promised.
-If your host cannot load native skills, read or upload its SKILL.md or use the standalone Amplify document. Use the formatter only with approved local access. See [technical explanation](HOW_IT_WORKS.md), [validation](../../research/VALIDATION.md) and [attribution](../../ACKNOWLEDGMENTS.md).
