@@ -1,0 +1,74 @@
+[
+  {
+    "id": "first-principles",
+    "path": "cards/first-principles.md",
+    "original_path": "thinking-toolkit-main/references/first-principles.md",
+    "sha256": "7a6a1c25389bdbb6a7ab0b98d1c98be11d54a83864c5e4e6412eb6488fb42fef",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  },
+  {
+    "id": "decision-matrix",
+    "path": "cards/decision-matrix.md",
+    "original_path": "thinking-toolkit-main/references/decision-matrix.md",
+    "sha256": "388e43a130ab0dcd3e228c7e916cd664fba072cfb17cc20aeca63dd43d03b242",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  },
+  {
+    "id": "issue-trees",
+    "path": "cards/issue-trees.md",
+    "original_path": "thinking-toolkit-main/references/issue-trees.md",
+    "sha256": "814d7b92ba20ae480a57b4b816ff1759789fec7caa9f4a189754f9a8e25b08eb",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  },
+  {
+    "id": "five-whys",
+    "path": "cards/five-whys.md",
+    "original_path": "thinking-toolkit-main/references/five-whys.md",
+    "sha256": "5df033fe7478ebd0ea9f40ed208bfcd283e1322778d4ad801e4e0cee5c47e762",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  },
+  {
+    "id": "inversion",
+    "path": "cards/inversion.md",
+    "original_path": "thinking-toolkit-main/references/inversion.md",
+    "sha256": "9703249505e842229000536807f765bdc2a2d1457c745bebf7a99dbbbe320c1d",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  },
+  {
+    "id": "red-teaming",
+    "path": "cards/red-teaming.md",
+    "original_path": "thinking-toolkit-main/references/red-teaming.md",
+    "sha256": "2b7c8d899099127e16c4a7f1ae5b6162239332bfe89bede650c08903cac1f987",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  },
+  {
+    "id": "fermi-estimation",
+    "path": "cards/fermi-estimation.md",
+    "original_path": "thinking-toolkit-main/references/fermi-estimation.md",
+    "sha256": "32cd63d6069990dc8eb8cf2bf6fc64ec47d1fdb5a6a772d42d5f8252df328a3f",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  },
+  {
+    "id": "after-action-review",
+    "path": "cards/after-action-review.md",
+    "original_path": "thinking-toolkit-main/references/after-action-review.md",
+    "sha256": "e2c51c974e44f5476b85e87246e5f8983173d64dfb9c7966a2e62a70b718d053",
+    "source": "ponomr/thinking-toolkit, supplied snapshot VERSION 1.2.1",
+    "license": "MIT",
+    "status": "SOURCE_INSPECTED_OR_RETAINED; MODEL_BENEFIT_NOT_TESTED"
+  }
+]

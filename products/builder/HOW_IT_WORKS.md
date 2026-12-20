@@ -1,0 +1,4 @@
+# How Builder works
+Goal → constraints and evidence → reuse/configure/adapt/invent selection → compact core and relevant procedure → standalone Markdown → explicit verification and bounded revision → artifact and limitations.
+PREPARE supplies guidance before an initial answer; AMPLIFY audits an existing answer while preserving prior correct work. The proposed compiler uses deterministic inputs and rejects invalid/missing fields instead of silently truncating. An optional execution adapter must use only authorized tools. Benchmark scoring must be independent of generated outputs; do not use unsafe eval or leak held-out answers.
+Example request: “Use this builder specification to produce one standalone PREPARE file for troubleshooting a Python packaging failure. No online or paid dependencies. Include exact verification steps.”
