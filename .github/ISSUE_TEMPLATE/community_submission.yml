@@ -1,0 +1,39 @@
+name: Community edition or experiment
+description: Link your independent work, report an experiment, or propose an improvement.
+title: "[Community] "
+body:
+  - type: input
+    id: baseline
+    attributes:
+      label: Original product and version
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What changed or what did you discover?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Public repo, download, or source link (if available)
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, limitations, compatible models and reproducibility
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: License, attribution, and permission to list
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Community rules
+      options:
+        - label: This submission is relevant and contains no private data, unsafe files, or fabricated claims.
+          required: true
