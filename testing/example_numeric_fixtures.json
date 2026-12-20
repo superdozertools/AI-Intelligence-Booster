@@ -1,0 +1,30 @@
+[
+  {
+    "id": "N01",
+    "prompt": "At 96 kHz, serial latencies are 2.5 ms and 48 samples. Total samples?",
+    "value": 288,
+    "unit": "samples",
+    "abs_tol": 0
+  },
+  {
+    "id": "N02",
+    "prompt": "Travel 30 km at 20 km/h and back at 60 km/h. Overall average speed?",
+    "value": 30.0,
+    "unit": "km/h",
+    "abs_tol": 1e-06
+  },
+  {
+    "id": "N03",
+    "prompt": "Probability goes from 25% to 40%. Difference in percentage points?",
+    "value": 15,
+    "unit": "percentage points",
+    "abs_tol": 0
+  },
+  {
+    "id": "N04",
+    "prompt": "Convert an amplitude ratio 0.25 to dB.",
+    "value": -12.041199826559248,
+    "unit": "dB",
+    "abs_tol": 0.0001
+  }
+]
