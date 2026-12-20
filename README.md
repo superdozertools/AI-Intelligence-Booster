@@ -14,15 +14,17 @@
 [![Flagship v1.1](https://img.shields.io/badge/Flagship-v1.1-orange.svg)](products/dai-unbound/v1.1/)
 [![Community](https://img.shields.io/badge/Community-Open-blue.svg)](https://github.com/superdozertools/AI-Intelligence-Booster/discussions)
 
-## Latest development milestone: v1.4 Candidate
+## DAI UNBOUND v1.4 — Community Edition
 
-The next flagship introduces 39 specialized procedures, including staged decisions under uncertainty, bounded correction and stronger constraint-based reasoning. The customer package has completed 74 reported package, document and scorer checks; comparative model trials remain pending.
+39 specialized intelligence procedures for reasoning, research, engineering, creativity, decision-making and systematic problem-solving. Free to use, adapt and improve.
 
-The v1.4 Candidate download will appear on the [Releases page](https://github.com/superdozertools/AI-Intelligence-Booster/releases) when its assets are uploaded. Until then, the verified public v1.1 files below remain available.
+[Get the latest community release](https://github.com/superdozertools/AI-Intelligence-Booster/releases)
+
+Download, attach and put the technology to work. Share your discoveries and improvements with the community.
 
 ## Download. Attach. Ask.
 
-### DAI UNBOUND Intelligence v1.1
+### Previous edition — DAI UNBOUND Intelligence v1.1
 
 **[⬇ DOWNLOAD THE INTELLIGENCE FILE](https://raw.githubusercontent.com/superdozertools/AI-Intelligence-Booster/main/products/dai-unbound/v1.1/DAI_UNBOUND_Intelligence_v1.1.md)**
 
