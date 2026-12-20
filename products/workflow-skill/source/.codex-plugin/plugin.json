@@ -1,9 +1,0 @@
-{
-  "name": "dai-unbound-workflow-intelligence",
-  "version": "0.3.0-public.1",
-  "description": "Public-safe community adaptation of DOZER Workflow Intelligence; advisory reusable workflows.",
-  "author": {
-    "name": "DOZER Applied Intelligence"
-  },
-  "skills": "./skills"
-}

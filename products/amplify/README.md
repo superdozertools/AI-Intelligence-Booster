@@ -1,6 +1,0 @@
-# DOZER BOOST Amplify v0.1
-[Open/download the single Markdown file](DOZER_BOOST_Amplify_v0.1.md).
-For everyday users: attach it to an existing AI conversation after receiving an initial answer. Ask the AI to use the companion to verify material claims, resolve remaining gaps and complete your request. If attachments are unavailable, copy the file as text. You can use it at the start of a new task too.
-It is a workflow aid, not a system override. The mechanism is task recovery, selective procedures, evidence classification, target-locked verification, bounded correction and completion. It favors minimum sufficient checking, not verbosity or automatic tool calls.
-Example: ask an AI for a software design, then attach and ask: “Continue the original task using this companion. Verify consequential claims, preserve correct work, resolve gaps, and finish the requested deliverable.”
-Works only to the extent the host follows instructions and provides actual tools. No install, API, internet or extra dependency required by the document. Comparative model improvement NOT TESTED. See [detailed mechanism](HOW_IT_WORKS.md), [validation](../../research/VALIDATION.md) and [attribution](../../ACKNOWLEDGMENTS.md).
