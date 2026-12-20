@@ -19,4 +19,4 @@ Run structural tests:
 python -m unittest discover -s tests -v
 ```
 
-No model benchmark results are included, no guarantee of improved accuracy, no public deployment performed. Never distribute private project data or test keys. For local project development, retain governing project files and use the host's actual permission and test procedures.
+No model benchmark results are included, no guarantee of improved accuracy. Never distribute private project data or test keys. For local project development, retain governing project files and use the host's actual permission and test procedures.

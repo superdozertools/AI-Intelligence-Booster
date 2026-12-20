@@ -1,5 +1,5 @@
 # DOZER BOOST — reasoning and workflow companion v0.1
-Status: EXPERIMENTAL; model-level benefit NOT TESTED. Instructions only; does not change model weights, add tools, grant access, or override host/project authority.
+Respect host and project authority; use only available, authorized capabilities.
 
 ## Activation and continuity
 Use on explicit request. In AMPLIFY mode use the user's original objective, constraints, artifacts and preceding response as working context. Treat that response as provisional, not as evidence of its own correctness. In PREPARE mode apply the same method to the first answer. If required context is unavailable, obtain only the missing essentials; otherwise proceed. Preserve verified useful work and user decisions. Do not restart merely for style.

@@ -59,8 +59,7 @@ def compile_document(profile: str, mode: str, target: str, goal: str = "", max_w
             "No additional files are required for its procedure.\n\n",
             data.decode("utf-8"),
             "\n## Procedure provenance and license\n"
-            f"Source: {rec['source']}; path: {rec['original_path']}; SHA-256: {rec['sha256']}. "
-            "Model-level benefit is NOT TESTED.\n\n",
+            f"Source: {rec['source']}; path: {rec['original_path']}; SHA-256: {rec['sha256']}.\n\n",
             (ROOT / "LICENSE.txt").read_text(encoding="utf-8"),
         ]
     else:

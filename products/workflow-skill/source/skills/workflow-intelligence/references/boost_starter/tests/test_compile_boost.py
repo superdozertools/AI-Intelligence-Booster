@@ -9,7 +9,10 @@ class TestCompiler(unittest.TestCase):
             for mode in ["prepare", "amplify"]:
                 with self.subTest(profile=profile, mode=mode):
                     result = compile_document(profile, mode, "unverified target", "My task")
-                    self.assertIn("EXPERIMENTAL", result)
+                    self.assertIn(f"Mode: {mode.upper()}", result)
+                    self.assertIn("Use only currently available authorized tools.", result)
+                    self.assertNotIn("EXPERIMENTAL", result)
+                    self.assertNotIn("Model-level benefit", result)
                     self.assertIn("Missing evidence", result)
                     if card:
                         self.assertIn(f"references/{card}.md", result)

@@ -22,5 +22,3 @@ Build an honest, capability-aware assistant workflow that creates compact, task-
 
 ## Delivery acceptance
 Provide the actual generated standalone Markdown and, only when useful, a ZIP/skill package with documented host requirements. Include exact run instructions, deterministic positive and negative tests, safe defaults and known limitations. Keep preexisting project authority and user permissions unchanged. If building software, inspect actual dependencies and the existing implementation first; supply real execution evidence or mark NOT RUN.
-
-Expected result: reusable reasoning and workflow support across providers, not modified model weights, guaranteed intelligence, or an automatically installed cross-platform plugin. Treat model-level benefit as unqualified until independently tested.

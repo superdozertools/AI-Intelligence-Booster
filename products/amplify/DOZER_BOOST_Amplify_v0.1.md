@@ -1,5 +1,5 @@
 # DOZER BOOST AMPLIFY v0.1 — portable companion
-Load after an initial answer or at the beginning of a new request. Activate explicitly. 
+Load after an initial answer or at the beginning of a new request. Activate explicitly.
 
 ## Apply the following method
 1. Recover the actual goal, constraints, previous decisions, available evidence and deliverable. Preserve the correct work already achieved. Treat any prior answer as a provisional candidate, not a source of truth. When no prior answer exists, work directly.
