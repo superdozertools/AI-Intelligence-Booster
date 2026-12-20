@@ -1,0 +1,3 @@
+# Security and privacy
+Treat community files, prompts, code and links as untrusted. Inspect code before running it, use a disposable environment where possible, verify downloaded file hashes and apply minimum permissions. A document does not grant tools, execution, network access or authority. Never run arbitrary model-generated code or upload credentials, private transcripts, production source, customer data or sensitive results.
+Report vulnerabilities privately using GitHub private vulnerability reporting if enabled; otherwise contact the maintainers without publishing exploit details or secrets. Report spam/abuse using GitHub reporting controls. No automated installs, paid calls, or production changes are part of this release.
