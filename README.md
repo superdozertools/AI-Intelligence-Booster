@@ -17,7 +17,7 @@ An open community developing practical, accessible AI workflows through reusable
 
 ## Release status
 
-The initial package is prepared; repository upload is in progress. These experimental tools are not model-weight upgrades. Comparative AI effectiveness and native skill installation remain untested.
+The founding experimental release is published. [Download the complete technology package](https://github.com/superdozertools/AI-Intelligence-Booster/releases/download/v1.0.0/AI-Intelligence-Booster-v1.0.zip) or [view release notes](https://github.com/superdozertools/AI-Intelligence-Booster/releases/tag/v1.0.0). Individual source files are currently distributed inside the release archive. These experimental tools are not model-weight upgrades. Comparative AI effectiveness and native skill installation remain untested.
 
 ## Community
 
